@@ -1,0 +1,27 @@
+{
+  "name": "インタビュー｜インタビューの準備・メモ・まとめ",
+  "short_name": "インタビュー",
+  "description": "準備：インタビューする人（名前・仕事・場所）、目的（何を知りたい？）、日時と時間（例：15分）。質問づくり：5W1H（いつ・どこ・だれ・何・なぜ・どのように）のヒントと、職業・地域・行事・人物の質問例。質問は並べかえ、「大事」に★。深掘りの",
+  "id": "/interview/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#9333ea",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
